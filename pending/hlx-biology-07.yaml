@@ -1,0 +1,11 @@
+id: hlx-biology-07
+category: biology
+difficulty: 2
+source: "Quanta Magazine《The Incredible, Elegant DNA Repair System Makes Gene Editing Work》"
+sourceUrl: "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/"
+author: "auto"
+status: draft
+question: |
+  我们常把基因编辑想成用“分子剪刀”精确剪掉坏基因，剪完就改好了。但细胞的DNA每天会受数千次损伤，说明它自有一套修补机制。请闭眼想：CRISPR这类工具只负责把DNA双链剪断，为什么最终结果是“让基因失活”还是“换成新序列”，并不由剪刀决定？直觉上“剪哪儿就改哪儿”为什么不对？
+answer: |
+  关键在细胞修复DNA双链断裂的两种方式。第一，非同源末端连接（NHEJ）：细胞把断口快速接回去，但常常接得不精确，会多出或缺少几个碱基，使该基因失去功能——这适合做“敲除”。第二，同源重组修复（HDR）：细胞以一段相似DNA为模板，把断口按模板精确补好；若人为提供模板，就能实现“替换”或“插入”。所以剪刀只决定“在哪里断”，而断后走哪条修复路径，才决定编辑结果。直觉“剪哪儿就改哪儿”忽略了：DNA不是被剪完就完事，细胞会立刻抢着修补，修补方式有随机、易错和精确模板依赖之分。也正因每天大量DNA损伤都靠修复系统处理，基因编辑技术才必须利用而不是绕过这套自然机制。
