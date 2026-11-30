@@ -1,0 +1,11 @@
+id: hlx-cosmos-03
+category: cosmos
+difficulty: 2
+source: "phys.org 2026-11 报道《Nearby black holes could disrupt a pulsar's cosmic clock》；脉冲星计时中的 Roemer 延迟与 Shapiro 延迟为公认结论（Shapiro, 1964；Hulse-Taylor 双星脉冲星）"
+sourceUrl: "https://phys.org/news/2026-11-nearby-black-holes-disrupt-pulsar.html"
+author: "auto"
+status: draft
+question: |
+  脉冲星被称作“宇宙时钟”：它像灯塔一样，两束辐射随自转扫过太空，扫到地球时我们就收到一个脉冲，规律得能拿来计时。现在假设一颗脉冲星附近有一颗黑洞。直觉上你会想：黑洞会把脉冲星挡住、甚至吞掉，那我们就收不到脉冲了——但天文学家说的“扰乱时钟”并不是这个意思：脉冲照样收到，只是时间对不上了。脉冲星本身没变慢也没变快，那这只“钟”是怎么被拨乱的？
+answer: |
+  关键点：脉冲星的自转（相当于钟摆）几乎不受影响，被扰乱的是脉冲到达地球的时间。黑洞的强引力会改变脉冲星与地球之间的时空：一方面，脉冲星会绕两者的共同质心运动，时远时近，光程变化让脉冲周期性提前或推迟到达（类似双星脉冲星的 Roemer 延迟）；另一方面，脉冲掠过黑洞附近时，引力像透镜一样把路径“拉长”（Shapiro 延迟），引力波还会让时空一伸一缩。于是我们收到的是一串“本来很准、却被引力拉扯得忽早忽晚”的脉冲。因此，真正的原因不在钟，而在时空本身在动；这也是脉冲星计时能用来寻找黑洞、检验引力的原因。
