@@ -1,0 +1,11 @@
+id: hlx-math-02
+category: math
+difficulty: 2
+source: "Quanta Magazine《With a Counterexample, Mathematicians Show That It's an Unfair World》；经典公平分配理论（Selfridge–Conway 三人蛋糕切分流程、Brams–Taylor 推广、不可分割物品的嫉妒-free 反例）"
+sourceUrl: "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"
+author: "auto"
+status: draft
+question: |
+  分东西最让人服气的标准是：分完后，每个人都觉得别人那份不比自己的好，哪怕自己那份其实更小。一块蛋糕两人分很简单：一人切、另一人先挑。三个人分蛋糕，也有一套切法能保证没人眼红。可如果分的不是蛋糕，而是几件拆不开的东西，比如一辆车、一台电视、一只猫，还能保证人人都不眼红吗？先别急着回答「多给点补偿就好」：补偿本身也会被人眼红。
+answer: |
+  不能保证。关键在于东西能不能切。可切的东西有确定解法：两人用「你切我选」；三人用 Selfridge–Conway 流程，每人先修剪自己最想要的那份，再按修剪后的份额依次挑选，可以保证没人眼红；更多人也已有 Brams–Taylor 等程序，任意多人都能做到。不可切的东西就崩了：两个人分一件双方都想要、又不能拆的东西，无论给谁，另一人都会觉得对方那份更好，不存在嫉妒-free 的分法。再推广一步：如果人数多于物品数，且人人都想要每件，必然有人一件也分不到，他一定眼红。现实中的「轮流挑」「抽签」「加钱补偿」都是妥协，而补偿物本身又可能制造新的眼红。Quanta 报道的新结果正是一个反例：某个被广泛研究的公平性基准并不总能达成。「公平」是一组会互相打架的数学条件，不是一个口号。
