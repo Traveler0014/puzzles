@@ -1,0 +1,11 @@
+id: hlx-biology-07
+category: biology
+difficulty: 2
+source: "Quanta Magazine《‘They Should Be Dead’: How Snow Insects Survive Freezing Temps》及文中提到的动物抗冻策略（过冷却、抗冻蛋白、冰核控制等）"
+sourceUrl: "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"
+author: "auto"
+status: draft
+question: |
+  雪面上温度远低于0℃，雪蝇却还能活动。最直觉的解释是：它体内有“防冻液”，把体液冰点降到了环境温度以下。这个解释只对了一小半，而且会漏掉关键：水在0℃以下不一定会立刻结冰，生物防冻也不只是“降低冰点”。那么，雪蝇可能靠哪些策略避免自己变成冰坨？这些策略分别在防什么？
+answer: |
+  核心不是把整瓶体液“兑防冻液”到冰点极低，那需要很高浓度，代价太大。更常见的策略有几层：一是过冷却，让体液在冰点以下仍保持液态；但过冷水怕“冰核”，尘埃、细菌或某些蛋白会触发结冰，所以昆虫要清除或隔离冰核。二是抗冻蛋白/糖蛋白，它们吸附到微小冰晶表面，阻止冰晶继续长大；这能产生“热滞”，但并非简单按浓度降低冰点。三是有些昆虫允许胞外先结冰、控制冰晶位置，保护细胞内不结冰。雪蝇被报道为从动物界“借用”多种抗冻策略，因此答案不是单一防冻液，而是“避免成核 + 抑制冰晶生长 + 必要时隔离冰晶”的组合。直觉答案只说了降冰点，漏掉了成核和冰晶生长这两个关键环节。
