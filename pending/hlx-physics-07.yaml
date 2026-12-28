@@ -1,0 +1,11 @@
+id: hlx-physics-07
+category: physics
+difficulty: 2
+source: "phys.org 报道《Lens-inspired approach could prepare giant quantum states with over 10,000 photons》；另用量子光学公认结论（Glauber：激光=相干态，光子数服从泊松分布，涨落约√n̄）"
+sourceUrl: "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html"
+author: "auto"
+status: draft
+question: |
+  关灯前看一眼台灯，按下开关，光就没了。我们习惯把光看成连续流动的波浪，又听说它其实是一颗颗光子。请想两件事：一束亮度很稳定的激光，每秒射出的光子数是不是一个确定的整数？如果这束光平均携带约一万个光子，这个数会上下浮动多少？另外，为什么'数目完全确定的光'在实验室里反而是稀罕物，需要专门去制备？
+answer: |
+  不是。激光发出的通常不是'恰好 N 个光子'，而是相干态：光子数服从泊松分布（Glauber 的量子光学结论）。若平均 n̄≈10000，则涨落约为 √n̄≈100，相对误差只有 1%——看起来稳定，但每次测量都可能不同。所以'光子是一颗颗的，数一数就知道'这个直觉是错的：亮度稳定只固定了平均值，并不消除涨落，而且涨落随 √n̄ 增长。要得到数目完全确定的福克态（Fock state），必须专门制备，且 N 越大越难——这正是那则'用透镜思路造出上万光子巨大量子态'报道的意义。另一层反直觉：数目确定时，光的相位是完全随机的；数目与相位不能同时精确（数-相不确定关系）。所以一台灯'亮得稳定'与'光子数确定'是两件不同的事。
